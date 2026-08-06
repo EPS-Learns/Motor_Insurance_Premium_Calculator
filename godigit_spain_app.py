@@ -16,7 +16,7 @@ except ImportError:
 # 1. Streamlit Page Configuration & Digit Theme Setup
 # -------------------------------------------------------------------
 st.set_page_config(
-    page_title="Go Digit Spain | Motor Premium Calculator",
+    page_title="Moto Spain | Motor Premium Calculator",
     page_icon="⚡",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -80,7 +80,7 @@ st.markdown("""
         color: #18181B !important;
     }
     
-    /* Top Global Navigation Bar - Centered Go Digit Spain Title */
+    /* Top Global Navigation Bar - Centered Moto Spain Title */
     .digit-nav {
         background-color: #18181B;
         padding: 1.2rem 2.2rem;
@@ -414,7 +414,7 @@ def calculate_digit_quote(user_input_df: pd.DataFrame, selected_coverages: list,
     }
 
 # -------------------------------------------------------------------
-# 4. Top Website Navigation Bar (Centered Go Digit Spain Title Only)
+# 4. Top Website Navigation Bar (Centered Moto Spain Title Only)
 # -------------------------------------------------------------------
 st.markdown("""
 <div class="digit-nav">
@@ -589,7 +589,7 @@ with tab_step4:
         profit_pct = st.slider("Target Underwriting Profit (%)", min_value=0.0, max_value=20.0, value=5.0, step=1.0) / 100.0
 
 with tab_step5:
-    st.markdown("#### 📖 Go Digit Motor Dataset & Variable Reference")
+    st.markdown("#### 📖 Moto Motor Dataset & Variable Reference")
     dict_data = [
         {"Variable": "insured_id", "Category": "Policy ID", "Description": "Unique policy identifier assigned sequentially."},
         {"Variable": "year", "Category": "Calendar Year", "Description": "Calendar year of policy risk term."},
@@ -817,7 +817,7 @@ def generate_digit_pdf(user_data, quote_data, table_rows, expense_pct, profit_pc
     pdf.set_text_color(*YELLOW_COLOR)
     pdf.set_font("Helvetica", "B", 24)
     pdf.set_xy(14, 8)
-    pdf.cell(0, 8, "go digit spain", ln=True)
+    pdf.cell(0, 8, "Moto spain", ln=True)
     
     pdf.set_text_color(255, 255, 255)
     pdf.set_font("Helvetica", "B", 10)
