@@ -654,7 +654,7 @@ except Exception as e:
 # -------------------------------------------------------------------
 # 8. Prominent Digit Yellow Price Banner & Summary
 # -------------------------------------------------------------------
-st.markdown("### ⚡ Your Instant Digit Insurance Quote")
+st.markdown("### ⚡ Your Instant Insurance Quote")
 
 col_price, col_stats = st.columns([2, 3])
 
