@@ -699,7 +699,7 @@ st.markdown("<br>", unsafe_allow_html=True)
 # -------------------------------------------------------------------
 # 9. Full Breakdown Table & Graph (Stacked Vertically)
 # -------------------------------------------------------------------
-st.markdown("#### 📑 Digit Coverage Price Breakup")
+st.markdown("#### 📑 Coverage Price Breakup")
 table_rows = []
 for cov, det in quote["coverage_details"].items():
     table_rows.append({
