@@ -689,7 +689,7 @@ with col_stats:
     
     st.markdown(f"""
     <div style="background:#FFFFFF; border-radius:12px; padding:12px 16px; border:1.5px solid #FDE047; display:flex; justify-content:space-between; align-items:center; box-shadow:0 4px 14px rgba(234, 179, 8, 0.08);">
-        <span style="font-size:0.88rem; font-weight:600; color:#3F3F46;">Digit Commercial Loading: {expense_pct*100:.0f}% Expenses + {profit_pct*100:.0f}% Profit Margin</span>
+        <span style="font-size:0.88rem; font-weight:600; color:#3F3F46;">Commercial Loading: {expense_pct*100:.0f}% Expenses + {profit_pct*100:.0f}% Profit Margin</span>
         <span class="badge-pill-yellow">Verified Actuarial Tariff</span>
     </div>
     """, unsafe_allow_html=True)
