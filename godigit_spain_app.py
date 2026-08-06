@@ -416,13 +416,13 @@ def calculate_digit_quote(user_input_df: pd.DataFrame, selected_coverages: list,
 # -------------------------------------------------------------------
 # 4. Top Website Navigation Bar (Centered Moto Spain Title Only)
 # -------------------------------------------------------------------
-st.markdown("""
-<div class="digit-nav">
-    <div class="digit-logo-text">
-        <span class="logo-go">go</span><span class="logo-digit">digit</span><span class="logo-spain">spain</span>
-    </div>
-</div>
-""", unsafe_allow_html=True)
+# st.markdown("""
+# <div class="digit-nav">
+#     <div class="digit-logo-text">
+#         <span class="logo-go">go</span><span class="logo-digit">digit</span><span class="logo-spain">spain</span>
+#     </div>
+# </div>
+# """, unsafe_allow_html=True)
 
 # -------------------------------------------------------------------
 # 5. Digit Header Hero Banner
