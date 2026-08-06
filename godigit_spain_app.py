@@ -452,7 +452,7 @@ tab_step1, tab_step2, tab_step3, tab_step4, tab_step5 = st.tabs([
     "2️⃣ Driving Location & Use",
     "3️⃣ Coverage Selection",
     "4️⃣ Commercial Loadings",
-    "📖 Digit Data Dictionary"
+    "📖 Data Dictionary"
 ])
 
 with tab_step1:
