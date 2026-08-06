@@ -430,7 +430,7 @@ def calculate_digit_quote(user_input_df: pd.DataFrame, selected_coverages: list,
 st.markdown("""
 <div class="digit-hero">
     <div class="digit-hero-title">
-        <span>⚡ Motor Insurance Premium Calculator</span>
+        <span>⚡ Motor Insurance Premium Calculator - Spain</span>
     </div>
     <div class="digit-hero-subtitle">
         Simple, Transparent & Powered by Advanced Actuarial Generalized Linear Models (GLMs)
