@@ -1,11 +1,11 @@
-# ⚡ Go Digit Spain | Motor Insurance Premium Pricing Engine
+# ⚡Spain | Motor Insurance Premium Pricing Engine
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-yellow.svg)](https://www.python.org/downloads/)
 [![GLM Actuarial Engine](https://img.shields.io/badge/actuarial-GLM%20Poisson%2FGamma-orange.svg)]()
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-An interactive, production-ready **Actuarial Motor Insurance Tariff & Premium Calculator** built for **Go Digit Spain**. Powered by Generalized Linear Models (GLMs) trained on motor insurance claims experience datasets.
+An interactive, production-ready **Actuarial Motor Insurance Tariff & Premium Calculator** built for ** Spain**. Powered by Generalized Linear Models (GLMs) trained on motor insurance claims experience datasets.
 
 ---
 
@@ -18,7 +18,7 @@ An interactive, production-ready **Actuarial Motor Insurance Tariff & Premium Ca
   4. 🪟 **Windscreen & Glass** (Zero Deductible Glass Repair)
   5. 📜 **Legal Defense Cover** (Litigation & Legal Protection)
 - 📊 **Commercial Underwriting Loadings**: Real-time breakdown of Net Risk Cost vs. Commercial Expenses and Target Profit Margins.
-- 🎨 **Go Digit Spain Design System**: Modern light-yellow theme, high-contrast cards, and step-by-step risk profiling wizard.
+- 🎨 **Spain Design System**: Modern light-yellow theme, high-contrast cards, and step-by-step risk profiling wizard.
 - 📄 **Instant PDF Quote Download**: Generates official, multi-section policy quotation schedules (`fpdf2`).
 - ☁️ **Cloud-Native Asset Management**: Automatic dynamic downloading of actuarial `.pkl` model files from GitHub Releases for seamless Streamlit Cloud deployment.
 
